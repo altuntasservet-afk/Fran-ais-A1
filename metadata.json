@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Bien Sûr — A1.1 Fransızca",
+  "description": "Bien sûr A1.1 müfredatına dayalı etkileşimli Fransızca soru-cevaplar, Türkçe karşılıklar, bölüm sonu kelime listeleri, pratik alıştırmalar ve yapay zeka eğitmeni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
